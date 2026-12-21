@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/romiqon-logo-silver.svg" alt="Romiqon logo" width="112" />
+  <img src="https://avatars.githubusercontent.com/u/371334894?s=200&amp;v=4" alt="Romiqon logo" width="112" height="112" />
 
   <h1>Romiqon</h1>
   <p><strong>Engineering without compromise.</strong></p>
